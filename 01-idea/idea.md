@@ -1,7 +1,7 @@
-# Napirend tervező
+# Ötlet - Klearly.
 
 ## Az ötlet egy mondatban
-Az app segít átláthatóbban és letisztultabban megszervezni a napi teendőket és
+A Klearly. segít átláthatóbban és letisztultabban megszervezni a napi teendőket és
 programokat, hogy egy igényes, kártyás felületen könnyedén átlásd a napodat.
 
 ## Kinek szól

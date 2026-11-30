@@ -1,4 +1,4 @@
-# Referenciák · Napirend tervező
+# Referenciák - Klearly.
 
 ## Versenytársak (4)
 

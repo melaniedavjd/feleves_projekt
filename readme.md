@@ -1,17 +1,17 @@
-# Napirend tervező
+# Klearly.
 
-Hallgató: David Melanie Erika
+### Hallgató: David Melanie Erika
 
 Platform: reszponzív web
 
-Figma tervfájl: <link, "anyone with the link can view">
+Figma tervfájl: https://www.figma.com/board/DXDBc6eemxEIbbXNlrYlHK/Portfolio?node-id=0-1&t=vQIBJWH1wvQarnyL-1
 
-FigJam kutatási tábla: https://www.figma.com/board/DXDBc6eemxEIbbXNlrYlHK/Portfolio?node-id=0-1&t=J2nRwbNBbNo3Mygv-1
+FigJam kutatási tábla: <link, "anyone with the link can view">
 
 Prototípus: <link, a 6. lépésből>
 
 ## Az ötlet egy mondatban
-Az app segít abban, hogy egy letisztult, vizuálisan rendezett felületen gyorsan és átláthatóan összerakják a napi teendőiket és programjaikat.
+A Klearly. segít embereknek abban, hogy egy letisztult, vizuálisan rendezett felületen gyorsan és átláthatóan összerakják a napi teendőiket és programjaikat.
 
 ## Állapot
 - [x] 1. lépés · Ötlet és referenciák (határidő: 2. alkalom)
