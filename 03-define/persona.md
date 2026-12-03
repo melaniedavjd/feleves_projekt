@@ -3,7 +3,7 @@
 ## Név és helyzet
 Rudolf, egyetemi hallgató, aki tanulmányai, munkája és párhuzamos teendői között lavírozva hol előre, hol spontán vagy külön eszközökön követi a napját.
 
-## Cél a saját szavaival
+## Cél
 - "Sokkal jobban éreztem volna magam, ha valahol vezettem volna az aznapi teendőimet."
 
 ## Viselkedés
