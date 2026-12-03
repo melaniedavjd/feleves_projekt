@@ -22,4 +22,5 @@ A Klearly. segít embereknek abban, hogy egy letisztult, vizuálisan rendezett f
 - [ ] 6. lépés · Prototípus, teszt, esettanulmány (határidő: záró bemutató)
 
 ## AI-használat (a teljes projekt)
-<eszköz · mire · mit változtattam rajta>, vagy: nem használtam
+
+A **4. lépésben (ötletelés)** az AI-t sparringpartnerként használtam: 20 ötletet kértem tőle a kiválasztott *Bizalom* irányú How Might We kérdésre, hogy segítse a Crazy 8s elindítását. A vázlatokat magam rajzoltam meg, és a két végleges irány (2. és 7. doboz) kitalálása és kiválasztása, valamint a koncepció és az értékajánlat véglegesítése is a saját döntésem volt.
