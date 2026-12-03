@@ -8,4 +8,7 @@ amely gyorsan rögzíti a piszkozatokat és teendőket, valamint lépésről lé
 hogy a nap végén ne frusztráció és hiányérzet maradjon, hanem tiszta kép.
 A hallgatói naptárakkal és zsúfolt feladatkezelőkkel szemben nem nyomja tele a képernyőt menükkel és határidős piros jelzésekkel, hanem arra fókuszál, ami ma tényleg elfér.
 
-Out of scope: 1. csapattársakkal való megosztás / közös naptár 2. részletes statisztikák és heti bontások 3. ismétlődő, összetett projekt aloldalak
+Out of scope:
+1. csapattársakkal való megosztás / közös naptár
+2. részletes statisztikák és heti bontások
+3. ismétlődő, összetett projekt aloldalak
