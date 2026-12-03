@@ -1,5 +1,4 @@
 # Journey map: Rudolf mai napja
-
 A journey map Rudolf (P1–P4) mai élményét követi végig egy többszálas napon, amikor a teendőit, programjait és határidőit próbálja átlátni és elvégezni.
 
 ## A legrosszabb szakasz

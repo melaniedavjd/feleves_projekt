@@ -12,4 +12,8 @@
 9. Van valami, amit meg kellett volna kérdeznem?
 10. Köszönöm. Visszajöhetek pár hét múlva egy prototípussal?
 
-Rákérdezések: Miért? · Mesélj róla többet. · Mi történt utána? · Meg tudod mutatni?
+Rákérdezések:
+- Miért?
+- Mesélj róla többet.
+- Mi történt utána?
+- Meg tudod mutatni?
