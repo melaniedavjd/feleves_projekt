@@ -1,4 +1,4 @@
-## Probléma
+## Probléma - Klearly.
 
 Rudolf számára kell egy mód arra, hogy átláthatóan nyomon kövesse a napi teendőit és programjait, mert a fejben tartás, a szétszórt feljegyzések és a váratlan vagy határidős helyzetek könnyen elcsúsztatják a napot, és utólagos hiányérzetet vagy kapkodást okoznak.
 Ma külön papírnaptárakat, füzeteket, telefonos naptárt vagy trükköket (korai kelés, fontossági sorrend, fejben vezetett checklist) használ, de ez nem működik, amikor váratlan programok szólnak közbe, egyszerre több határidő torlódik, vagy teherré válik a párhuzamos eszközök követése.

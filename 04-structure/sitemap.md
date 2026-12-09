@@ -1,4 +1,4 @@
-## Sitemap
+## Sitemap - Klearly.
 
 Navigációs minta: lépések sora és egymásba nyíló listák, mert a feladat egyetlen fókuszált útvonal az átütemezésre és a gyors rögzítésre, nem bonyolult menürendszer.
 - | 01 | Mai napom           | mai dátum, mai teendők listája, piszkozat jelölés, „+ Új elem” indító, piszkozat teendővé alakítása, teendő kipipálása |
