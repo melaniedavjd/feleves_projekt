@@ -6,7 +6,7 @@
 
 Platform: reszponzív web
 
-Figma tervfájl: https://www.figma.com/design/SB0Zpnb8dSl2ZxhWm7hlih/ux-klearly?node-id=0-1&t=54jxsjPLtTmhHWIx-1
+Figma tervfájl: https://www.figma.com/design/jQfbx6D2HPf7KInDbDBiy9/ux-klearly?node-id=21-32&t=RYImEDVysXVmdMv1-1
 
 FigJam kutatási tábla: https://www.figma.com/board/DXDBc6eemxEIbbXNlrYlHK/ux-klearly?node-id=0-1&t=54jxsjPLtTmhHWIx-1
 
