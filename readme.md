@@ -1,6 +1,6 @@
 # Klearly.
 
-<img title="logo" alt="logo" src="/01-idea/img/klearly-logo.jpg">
+<img title="logo" alt="logo" src="/01-idea/img/klearly-logo-02.jpg">
 
 ### Hallgató: David Melanie Erika
 
